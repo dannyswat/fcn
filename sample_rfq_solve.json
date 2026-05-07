@@ -1,0 +1,38 @@
+{
+  "rfq_id": "RFQ-2026-002",
+  "product_type": "FCN",
+  "trade_date": "2026-05-07",
+  "tenor": "1Y",
+  "notional": 1000000,
+  "currency": "USD",
+  "coupon_rate": 0,
+  "coupon_frequency": "quarterly",
+  "barrier_level": 0.75,
+  "strike": 1.0,
+  "underlyings": [
+    {
+      "ticker": "AAPL",
+      "initial_price": 210.50,
+      "current_price": 210.50
+    },
+    {
+      "ticker": "MSFT",
+      "initial_price": 415.00,
+      "current_price": 415.00
+    },
+    {
+      "ticker": "GOOGL",
+      "initial_price": 175.00,
+      "current_price": 175.00
+    }
+  ],
+  "settlement": "cash",
+  "issue_date_lag_days": 2,
+  "settlement_lag_days": 2,
+  "markup_bps": 50,
+  "knock_out": {
+    "level": 1.0,
+    "observation_frequency": "quarterly"
+  },
+  "target_offered_value_pct": 100
+}
